@@ -1,5 +1,5 @@
 # 📌Main Domain
-[https://yarrlist.com](https://yarrlist.com)
+[https://yarrlist.net](https://yarrlist.net)
 
 # 💾Backups
 [https://yarrlist.xyz](https://yarrlist.xyz/)
